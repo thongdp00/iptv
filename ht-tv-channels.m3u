@@ -650,13 +650,8 @@ http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314081&extens
 http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314082&extension=ts
 #EXTINF:-1 tvg-id="ch-beplaysportsfhd" tvg-name="PLAY SPORTS FHD" tvg-logo="https://go4.pw/EUROPE/play.png" group-title="🔹Thể thao quốc tế🔹",PLAY SPORTS  🇧🇪 
 http://ziggo.pro:80/play/live.php?mac=00:1A:79:B2:BF:78&stream=130317&extension=ts
-#EXTINF:-1 tvg-id="ch-uknowhknowsports1" tvg-name="UK - NOW HK NOW SPORTS 1" tvg-logo="https://go4.pw/UK/NOW.png" group-title="🔹Thể thao quốc tế🔹", NOW SPORTS 1 🇭🇰
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=382835&extension=ts
-#EXTINF:-1 tvg-id="ch-uknowhknowsports2" tvg-name="UK - NOW HK NOW SPORTS 2" tvg-logo="https://go4.pw/UK/NOW.png" group-title="🔹Thể thao quốc tế🔹", NOW SPORTS 2 🇭🇰
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=382836&extension=ts
 #EXTINF:-1 tvg-id="ch-frligue11fhd" tvg-name="┃FR┃ LIGUE 1+ 1 FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/LIGUE 1+/LIGUE 1+.png" group-title="🔹Thể thao quốc tế🔹",  LIGUE 1+ 1 🇫🇷 (Ligue 1)
 http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=1258813&extension=ts
-
 #EXTINF:-1 tvg-id="ch-frcanalchampionsleaguefhd" tvg-name="┃FR┃ CANAl+ CHAMPIONS LEAGUE FHD" tvg-logo="https://cdn.upanhlaylink.com/i/P6RPZyZO.webp" group-title="🔹Thể thao quốc tế🔹", CANAl+ CHAMPIONS LEAGUE 🇫🇷 (C1)
 http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=941625&extension=ts
 #EXTINF:-1  tvg-name="UEFA Champions League 🇺🇸" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/champion_leagues.png" group-title="🔹Thể thao quốc tế🔹",CBS UEFA Champions League 🇺🇸 (C1)
@@ -720,9 +715,6 @@ https://sps2.starzplayarabia.com/out/v1/15e7d1ffb99746dda03f71dbbbc3c08b/index.m
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13
 https://sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd
-#EXTINF:-1 tvg-id="PREMIER_LEAGUE_TV " tvg-name="PREMIER_LEAGUE_TV " tvg-logo="https://raw.githubusercontent.com/zokerpunk/logo/refs/heads/main/sport/primier.png" group-title="🔹Thể thao quốc tế🔹",PREMIER_LEAGUE_TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://aox.life:80/live/Meric/Meric2023/149450.m3u8
 #EXTINF:-1 tvg-id="skybundesliga.de" tvg-name="┃DE┃ SKY SPORT BUNDESLIGA FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/SKY SPORT BUNDESLIGA/SKY SPORT BUNDESLIGA.png" group-title="🔹Thể thao quốc tế🔹", SKY SPORT BUNDESLIGA 🇩🇪
 http://line.hey-ott.net:80/play/live.php?mac=00:1A:79:E7:02:DD&stream=760846&extension=ts
 #EXTINF:-1 tvg-id="skysportf1.de" tvg-name="┃DE┃ SKY SPORT F1 FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/SKY SPORT/SKY SPORT F1.png" group-title="🔹Thể thao quốc tế🔹", SKY SPORT F1 🇩🇪
