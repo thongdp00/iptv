@@ -648,18 +648,15 @@ http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314080&extens
 http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314081&extension=ts
 #EXTINF:-1 tvg-id="ch-ukhubpremier6fhd" tvg-name="┃UK┃ HUB PREMIER 6 FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/┃UK┃ HUB PREMIER PPV/HUB PREMIER 6.png" group-title="🔹Thể thao quốc tế🔹",HUB PREMIER 6 🇬🇧 (NHA)
 http://me.mdmfista.com/play/live.php?mac=00:1A:79:01:AB:7F&stream=1314082&extension=ts
-#EXTINF:-1 tvg-id="ch-beplaysportsfhd" tvg-name="PLAY SPORTS FHD" tvg-logo="https://go4.pw/EUROPE/play.png" group-title="🔹Thể thao quốc tế🔹",PLAY SPORTS 1 🇧🇪 
+#EXTINF:-1 tvg-id="ch-beplaysportsfhd" tvg-name="PLAY SPORTS FHD" tvg-logo="https://go4.pw/EUROPE/play.png" group-title="🔹Thể thao quốc tế🔹",PLAY SPORTS  🇧🇪 
 http://ziggo.pro:80/play/live.php?mac=00:1A:79:B2:BF:78&stream=130317&extension=ts
-#EXTINF:-1 tvg-id="ch-beplaysportsfhd" tvg-name="PLAY SPORTS FHD" tvg-logo="https://go4.pw/EUROPE/play.png" group-title="🔹Thể thao quốc tế🔹",PLAY SPORTS 2 🇧🇪 
-http://ziggo.pro:80/play/live.php?mac=00:1A:79:B2:BF:78&stream=303720&extension=ts
 #EXTINF:-1 tvg-id="ch-uknowhknowsports1" tvg-name="UK - NOW HK NOW SPORTS 1" tvg-logo="https://go4.pw/UK/NOW.png" group-title="🔹Thể thao quốc tế🔹", NOW SPORTS 1 🇭🇰
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=382835&extension=ts
 #EXTINF:-1 tvg-id="ch-uknowhknowsports2" tvg-name="UK - NOW HK NOW SPORTS 2" tvg-logo="https://go4.pw/UK/NOW.png" group-title="🔹Thể thao quốc tế🔹", NOW SPORTS 2 🇭🇰
-http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=382834&extension=ts
+http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=382836&extension=ts
 #EXTINF:-1 tvg-id="ch-frligue11fhd" tvg-name="┃FR┃ LIGUE 1+ 1 FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/LIGUE 1+/LIGUE 1+.png" group-title="🔹Thể thao quốc tế🔹",  LIGUE 1+ 1 🇫🇷 (Ligue 1)
 http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=1258813&extension=ts
-#EXTINF:-1 tvg-id="canalplussport.fr" tvg-name="┃FR┃ CANAL + SPORT FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR MY CANAL+ SPORTS/CANAL + SPORT.png" group-title="🔹Thể thao quốc tế🔹", CANAL + SPORT 🇫🇷
-http://cf.uktvpanel.com:80/play/live.php?mac=00:1A:79:00:00:10&stream=599983&extension=ts
+
 #EXTINF:-1 tvg-id="ch-frcanalchampionsleaguefhd" tvg-name="┃FR┃ CANAl+ CHAMPIONS LEAGUE FHD" tvg-logo="https://cdn.upanhlaylink.com/i/P6RPZyZO.webp" group-title="🔹Thể thao quốc tế🔹", CANAl+ CHAMPIONS LEAGUE 🇫🇷 (C1)
 http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=941625&extension=ts
 #EXTINF:-1  tvg-name="UEFA Champions League 🇺🇸" tvg-logo="https://m.media-amazon.com/images/G/01/LCXO_Station_Logos/champion_leagues.png" group-title="🔹Thể thao quốc tế🔹",CBS UEFA Champions League 🇺🇸 (C1)
