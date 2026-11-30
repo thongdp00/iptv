@@ -1,5 +1,38 @@
 #EXTM3U url-tvg="https://epg.io.vn/epgc.xml"
 
+
+https://livevlisctcdnw.seenow.vn/livesnv2/VTV1_HD/manifest.mpd
+
+https://livesct.vtvprime.vn/Live_DASHDRM1/VTV2_HD/manifest.mpd
+
+https://livevliatmcdw.seenow.vn/live/data8/VTV3_HD/Live_DASHDRM/VTV3_HD.mpd
+
+https://livesct.vtvprime.vn/Live_DASHDRM1/VTV4_HD/manifest.mpd
+
+https://livesct.vtvprime.vn/Live_DASHDRM1/VTV5_HD/manifest.mpd
+
+https://livevlisctcdnw.seenow.vn/livesnv2/VTV5_TNB/manifest.mpd
+
+https://livevlisctcdnw.seenow.vn/livesnv2/VTV5_TN/manifest.mpd
+
+https://livevliatmcdw.seenow.vn/live/data8/VTV6/Live_DASHDRM/VTV6.mpd
+
+https://livebytsct.vtvprime.vn/livesnv2/VTV6/manifest.mpd
+
+https://livesct.vtvprime.vn/Live_DASHDRM1/VIETNAMTODAY/manifest.mpd
+
+https://livezenatm.vtvprime.vn/live/data8/VTV6_HD/Live_DASHDRM/VTV6_HD.mpd
+
+https://livesct.vtvprime.vn/Live_DASHDRM1/VTV8_HD/manifest.mpd
+
+https://livesct.vtvprime.vn/Live_DASHDRM1/VTV7_HD/manifest.mpd
+
+https://livezenatm.vtvprime.vn/live/data8/VTV9_HD/Live_DASHDRM/VTV9_HD.mpd
+
+https://livevlisctcdnw.seenow.vn/livesnv2/PHIM_VIET/manifest.mpd
+
+https://livebytatm.vtvprime.vn/live/data8/HGTV/Live_DASHDRM/HGTV.mpd
+
 #EXTINF:-1 tvg-id="tv360plus1" group-title="🔹Sự Kiện TV360🔹" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png", TV360+1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
