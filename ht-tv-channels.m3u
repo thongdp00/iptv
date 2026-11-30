@@ -1790,6 +1790,9 @@ https://vmttv.dpdns.org/tv360/?id=360-hai-tinh-cam
 #EXTINF:-1 tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/13/13/1776063200976/6ced2ef539a4_640_360.png" group-title="🔹Phim truyện🔹", 360 Phim Kinh Điển
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/?id=360-phim-kinh-dien
+#EXTINF:-1 tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/13/13/1776063200976/6ced2ef539a4_640_360.png" group-title="🔹Phim truyện🔹", 360 K-Drama
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-k-drama
 #EXTINF:-1 tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/13/13/1776063223569/462daff06d9d_640_360.png" group-title="🔹Phim truyện🔹", 360 Anime
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 
 https://vmttv.dpdns.org/tv360/?id=360-anime
