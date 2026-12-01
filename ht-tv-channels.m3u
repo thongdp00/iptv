@@ -680,8 +680,6 @@ http://aox.life:80/live/Meric/Meric2023/149442.m3u8
 http://aox.life:80/live/Meric/Meric2023/149439.m3u8
 #EXTINF:-1  tvg-name="DAZN FAST+"  tvg-logo="https://cdn.upanhlaylink.com/i/yXYFJEVv.jpg"group-title="🔹Thể thao quốc tế🔹",DAZN FAST+ 🇩🇪
 http://iptvgo.cc:80/live/De123/De123/662259.m3u8
-#EXTINF:-1 tvg-id="SkySports1.mx@SD" tvg-logo="https://i.imgur.com/9onSfMi.png" group-title="🔹Thể thao quốc tế🔹",Sky Sports 1 🇲🇽 (LALIGA)
-http://45.228.234.9:8000/play/a06b/index.m3u8
 #EXTINF:-1 tvg-id="mutv.uk" tvg-name="┃UK┃ MUTV FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/UK SKY SPORTS HD/MUTV.png" group-title="🔹Thể thao quốc tế🔹",MUTV 🇬🇧
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.upanhlaylink.com/i/aPZ8rTie.jpg"group-title="🔹Thể thao quốc tế🔹",Liverpool FC TV 🇬🇧
@@ -1228,6 +1226,8 @@ https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11111111111111118111000000000000:3f9a6a4b15d8e0eba9f6733ce7c066e5
 https://lott-web-opus.cdn.avp.telus.net/232006003169/vxfmt=dp/manifest.mpd?device_profile=dashvmx
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bFYHxJf/dazngolf.png" group-title="🔹Thể thao quốc tế🔹", PGA Tour 🇺🇸
+https://dbrb49pjoymg4.cloudfront.net/10001/99991281/hls/playlist.m3u8?ads.xumo_channelId=99991281
 #EXTINF:-1 tvg-id="CBS.Sports.Network.HD.us2" tvg-name="CBS SPORT GONZALO" tvg-logo="https://logo.m3uassets.com/cbssportsnetwork.png" group-title="🔹Thể thao quốc tế🔹",CBS SPORT NETWORK 🇺🇸
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
