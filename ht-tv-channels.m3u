@@ -857,7 +857,7 @@ http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=988856&exte
 #EXTINF:-1  tvg-name="Bein Sports 4" tvg-id="Beinsports.4.tr" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports 4 🇹🇷
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=988858&extension=ts
-#EXTINF:-1  tvg-name="Bein Sports 5" tvg-id="Beinsports.5.tr" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports 5 🇹🇷
+#EXTINF:-1  tvg-name="Bein Sports 5" tvg-id="Beinsports.5.tr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c6/BeIN_Sports_5_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="🔹Thể thao quốc tế🔹",Bein Sports 5 🇹🇷
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=988861&extension=ts
 #EXTINF:- tvg-name="Bein Sports MAX 1 " tvg-id="Beinsports.1.tr" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports MAX 1 🇹🇷
