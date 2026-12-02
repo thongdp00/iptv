@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://epg.io.vn/epgc.xml"
+#EXTM3U url-tvg="https://epg.io.vn/epgc.xml" 
 
 #EXTINF:-1 tvg-id="tv360plus1" group-title="🔹Sự Kiện TV360🔹" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png", TV360+1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
@@ -22,8 +22,8 @@ https://vmttv.dpdns.org/tv360/?id=tv360-3
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=70d033252d025d719ba70a37acc0f5c8:6ca465d8b3018f1604da6d43d3395a6d
-https://vmttv.dpdns.org/tv360/?id=tv360-4
+#KODIPROP:inputstream.adaptive.license_key=f6ae18fbe05a596da5c9ea312d3257e2:9e1eda8e6c4405c3751300309eb5822c
+https://vmttv.dpdns.org/tv360/mpd.php?id=2458&cdn=1
 #EXTINF:-1 tvg-id="tv360plus5" group-title="🔹Sự Kiện TV360🔹" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/21/1727189978632/51f31c767a91_640_360.png", TV360+5
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -690,7 +690,9 @@ http://team-tv.co:81/milan/index.m3u8
 https://amg27604-amg27604c1-amgplt0165.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0165/playlist.m3u8
 #EXTINF:-1 tvg-id="RealMadridTVEnglish.es@SD" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="🔹Thể thao quốc tế🔹",Real Madrid TV 🇪🇸
 http://88.212.15.50/live/real_madrid_tv/index.m3u8
-#EXTINF:-1 cuid="1486" tvg-name="" tvg-id="67a52c8397782f00081879aa" tvg-logo="https://images.pluto.tv/channels/67a52c8397782f00081879aa/colorLogoPNG.png" group-title="🔹Thể thao quốc tế🔹", Barça TV 🇪🇸
+#EXTINF:-1 tvg-id="FBTV.tr@SD" tvg-logo="https://i.imgur.com/qBVqtYd.png" group-title="🔹Thể thao quốc tế🔹",FB TV 🇹🇷
+http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=695&extension=ts
+#EXTINF:-1  tvg-name="" tvg-id="67a52c8397782f00081879aa" tvg-logo="https://images.pluto.tv/channels/67a52c8397782f00081879aa/colorLogoPNG.png" group-title="🔹Thể thao quốc tế🔹", Barça TV 🇪🇸
 https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-id="STARZPLAY SPORTS 1" tvg-name="STARZPLAY SPORTS 1" tvg-logo="https://cdn.upanhlaylink.com/i/k6qu6uVa.png" group-title="🔹Thể thao quốc tế🔹",STARZPLAY SPORTS 1 🇦🇪 (Seria A)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -755,11 +757,11 @@ http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=177697&extensi
 http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=177694&extension=ts
 #EXTINF:-1 tvg-name="SKY SPORT MOTOGP" tvg-logo="https://cdn.upanhlaylink.com/i/EfwHSYb4.webp" group-title="🔹Thể thao quốc tế🔹",SKY SPORT MOTOGP
 http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=177700&extension=ts
-#EXTINF:-1 tvg-chno="" cuid="1524" tvg-id="Premier.Sports.1.HD.uk" tvg-logo="https://iili.io/KWnBoiB.png" group-title="🔹Thể thao quốc tế🔹",PremierSports 1 🇮🇪 (LALIGA)
+#EXTINF:-1  tvg-id="Premier.Sports.1.HD.uk" tvg-logo="https://iili.io/KWnBoiB.png" group-title="🔹Thể thao quốc tế🔹",PremierSports 1 🇮🇪 (LALIGA)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-chno="" cuid="1527" tvg-chno="" cuid="470" tvg-id="Premier.Sports.2.HD.uk" tvg-logo="https://iili.io/KWnCF1I.png" group-title="🔹Thể thao quốc tế🔹",PremierSports 2 🇮🇪 (LALIGA)
+#EXTINF:-1  tvg-id="Premier.Sports.2.HD.uk" tvg-logo="https://iili.io/KWnCF1I.png" group-title="🔹Thể thao quốc tế🔹",PremierSports 2 🇮🇪 (LALIGA)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
@@ -841,19 +843,19 @@ https://otte.cache.aiv-cdn.net/syd-nitro/live/dash/enc/q4u5nwaogz/out/v1/18de6d3
 https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="beIN Sports HDTV (Spanish)" tvg-logo="https://i.ibb.co.com/44jf5LR/beinxtraes.png" group-title="🔹Thể thao quốc tế🔹" , BEIN SPORTS XTRA ñ 🇺🇸
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
-#EXTINF:-1 tvg-chno="" cuid="1819" tvg-name="Bein Sports 1" tvg-id="Beinsports.1.tr" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports 1 🇹🇷
+#EXTINF:-1  tvg-name="Bein Sports 1" tvg-id="Beinsports.1.tr" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports 1 🇹🇷
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=988850&extension=ts
-#EXTINF:-1 tvg-chno="" cuid="1819" tvg-name="Bein Sports 2" tvg-id="Beinsports.2.tr" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS2_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports 2 🇹🇷
+#EXTINF:-1  tvg-name="Bein Sports 2" tvg-id="Beinsports.2.tr" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS2_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports 2 🇹🇷
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=988854&extension=ts
-#EXTINF:-1 tvg-chno="" cuid="1820" tvg-name="Bein Sports 3" tvg-id="Beinsports.3.tr" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports 3 🇹🇷
+#EXTINF:-1  tvg-name="Bein Sports 3" tvg-id="Beinsports.3.tr" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS3_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports 3 🇹🇷
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=988856&extension=ts
-#EXTINF:-1 tvg-chno="" cuid="1822" tvg-name="Bein Sports 4" tvg-id="Beinsports.4.tr" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports 4 🇹🇷
+#EXTINF:-1  tvg-name="Bein Sports 4" tvg-id="Beinsports.4.tr" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports 4 🇹🇷
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=988858&extension=ts
-#EXTINF:-1 tvg-chno="" cuid="1822" tvg-name="Bein Sports 5" tvg-id="" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports 5 🇹🇷
+#EXTINF:-1  tvg-name="Bein Sports 5" tvg-id="Beinsports.5.tr" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS4_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports 5 🇹🇷
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
 http://me.mdmfista.com:80/play/live.php?mac=00:1B:79:49:14:81&stream=988861&extension=ts
 #EXTINF:- tvg-name="Bein Sports MAX 1 " tvg-id="Beinsports.1.tr" tvg-logo="https://assets.bein.com/mena/sites/3/2015/06/beIN_SPORTS1_DIGITAL_Mono.png" group-title="🔹Thể thao quốc tế🔹",Bein Sports MAX 1 🇹🇷
@@ -1214,12 +1216,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cb308ff4c4ec835baa2956212507de52:aa45e839f15058df50342ace8d040a48
 https://bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/k58vbwnfxd/out/v1/9d17735364d64fe9ad310d6c9648c975/cenc.mpd
-#EXTINF:-1 tvg-id="GolfChannel.cz@SD" tvg-logo="https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png" group-title="🔹Thể thao quốc tế🔹",Golf Channel 🇨🇿 
-https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
-#EXTINF:-1 tvg-id="GolfPlus.fr@SD" tvg-logo="https://i.imgur.com/WHnddkg.png" group-title="🔹Thể thao quốc tế🔹",Golf + 🇫🇷
-http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8
-#EXTINF:-1 tvg-id="Unbeaten.us@SD" tvg-logo="https://i.imgur.com/LmkNt3v.png" group-title="🔹Thể thao quốc tế🔹",Unbeaten 🇺🇸
-https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #EXTINF:-1 tvg-logo="https://gn-images-stb-opus.cdn.avp.telus.net/assets/s65385_ld_h15_ab.png?w=400" group-title="🔹Thể thao quốc tế🔹", NBC Golf Channel 🇺🇸
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referer=https://portal.app.flow.com.ar
@@ -1235,7 +1231,7 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99991281/hls/playlist.m3u8?ads.xumo_c
 https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 #EXTINF:-1 cuid="1803" tvg-name="Kozoom 🇺🇸" tvg-logo="https://tv.kozoom.com/favicon.ico" group-title="🔹Thể thao quốc tế🔹",Kozoom 🇺🇸 (BIDA)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01743-sportstribal-kozoom-sportstribal/playlist.m3u8
-#EXTINF:-1 tvg-id="Viju+ Sport.ru" tvg-logo="https://i.ibb.co.com/jf7QwkY/vijuplusport.png" group-title="🔹Thể thao quốc tế🔹", Viju+ Sport 🇷🇺 (BIDA)
+#EXTINF:-1 tvg-id="Viju+ Sport.ru" tvg-logo="https://i.ibb.co.com/jf7QwkY/vijuplusport.png" group-title="🔹Thể thao quốc tế🔹", Viju+ Sport 🇷🇺 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d8d1a36f394fb8e6bd462a866173b50b:def989972f28b35f41a37e50863b69b8
@@ -1327,16 +1323,12 @@ https://cdn.pishow.tv/ott/live/1161/master.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash3.antik.sk/stream/nvidia_joj_sport_2/playlist_cenc.mpd
-#EXTINF:-1 tvg-id="LEquipe.fr@SD" tvg-logo="https://i.imgur.com/t35zhM9.png"  group-title="🔹Thể thao quốc tế🔹",L'Equipe 🇫🇷
-https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
-#EXTINF:-1 tvg-id="FastFunBox.nl@SD" tvg-logo="https://i.imgur.com/a9ZtP17.png" group-title="🔹Thể thao quốc tế🔹",Fast&FunBox 🇳🇱
-https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="ASpor.tr@SD" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="🔹Thể thao quốc tế🔹",A Spor 🇹🇷
 http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=615828&extension=ts
 #EXTINF:-1 tvg-id="Sportitalia.HD.it" tvg-logo="https://i.imgur.com/0CJGGgd.png" group-title="🔹Thể thao quốc tế🔹",Sportitalia 🇮🇹
 http://spacextv.live:8080/play/live.php?mac=00:1A:79:BB:F6:3A&stream=1102530&extension=ts
-#EXTINF:-1 tvg-id="FBTV.tr@SD" tvg-logo="https://i.imgur.com/qBVqtYd.png" group-title="🔹Thể thao quốc tế🔹",FB TV 🇹🇷
-http://line.hey-ott.net:80/play/live.php?mac=A0:BB:3E:04:BF:83&stream=695&extension=ts
+#EXTINF:-1 tvg-id="Unbeaten.us@SD" tvg-logo="https://i.imgur.com/LmkNt3v.png" group-title="🔹Thể thao quốc tế🔹",Unbeaten 🇺🇸
+https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #EXTINF:-1 tvg-id="Fubo.Sports.us" tvg-name="Fubo Sports" tvg-logo="https://logo.m3uassets.com/fubosportsnetwork.png" group-title="🔹Thể thao quốc tế🔹",Fubo Sports Network 🇺🇸
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -1801,6 +1793,8 @@ https://vmttv.dpdns.org/tv360/?id=360-doraemon
 https://vmttv.dpdns.org/tv360/?id=360-song-khoe
 #EXTINF:-1 tvg-id="360chautinhtri"  tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791859374603/b55409354603_640_360.png" group-title="🔹Phim truyện🔹", 360 Châu Tinh Trì
 https://vmttv.dpdns.org/tv360/?id=360-chau-tinh-tri
+#EXTINF:-1 tvg-id="360bolero"  tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791858575882/443f73b6662b_640_360.png" group-title="🔹Phim truyện🔹", 360 Bolero
+
 
 #EXTINF:-1 tvg-logo="https://images.fptplay53.net/media/OTT_ECS/2026/10/12/baytienthefataldealz20261920x10801_1791800464791.jpg" group-title="🔹Phim truyện🔹", Bẫy Tiền: Cú Lừa Tiền Tỉ
 https://a.kvp726.com/20261013/cbcYptZk/3500kb/hls/index.m3u8
