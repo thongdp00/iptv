@@ -1224,13 +1224,12 @@ https://video.beeline.tv/live/d/channel173.isml/manifest-stb.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4b2e5f5d42771121d0dc5f6c9f74ac30:60460fa43257c537ba19a7f735d8177c
 https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/4eia4ypjxr/out/v1/2c628105d22c47dcb532e26968706a83/cenc.mpd
-#EXTINF:-1 tvg-id="Fox Sports 1 HDTV" tvg-logo="https://cdn.upanhlaylink.com/i/R9YzRZqR.webp" group-title="🔹Thể thao quốc tế🔹", FOX SPORTS 🇺🇸
+#EXTINF:-1 tvg-id="Fox Sports" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-fubotv-718.png" group-title="🔹Thể thao quốc tế🔹", FOX SPORTS 🇺🇸
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://livesport.io.vn/ott/kids.xml
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd
-#EXTINF:-1 tvg-id="Fox Sports 1 HDTV" tvg-logo="https://i.ibb.co.com/JWYjRrF/fs1.png" group-title="🔹Thể thao quốc tế🔹", FS1 🇺🇸
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-logo="https://livesport.io.vn/logo/sport/fs1.png" group-title="🔹Thể thao quốc tế🔹",FS1 🇺🇸
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://livesport.io.vn/ott/kids.xml
@@ -1318,24 +1317,6 @@ https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fa5e8db5359fc7d1f15207d5de2a3ac4:78a6c0a41972dfdba2145ae0ad4bd681
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/xtkswns2yn/out/v1/9c348c1bc962495a9420f01ac0964a86/cenc.mpd
-#EXTINF:-1 tvg-id="CYTAVISION SPORT PREMIERE LEAGUE" tvg-logo="https://cdn.upanhlaylink.com/i/VuyAm6b8.jpg" group-title="🔹Thể thao quốc tế🔹",CYTAVISION SPORT PREMIERE LEAGUE 🇬🇷
-http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=1017405&extension=ts
-#EXTINF:-1 tvg-id="CYTAVISION SPORT 1" tvg-logo="https://cdn.upanhlaylink.com/i/dREEWyD7.webp" group-title="🔹Thể thao quốc tế🔹",CYTAVISION SPORT 1 🇬🇷
-http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=758636&extension=ts
-#EXTINF:-1 tvg-id="CYTAVISION SPORT 2" tvg-logo="https://cdn.upanhlaylink.com/i/CeGKu5tQ.webp" group-title="🔹Thể thao quốc tế🔹",CYTAVISION SPORT 2 🇬🇷
-http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=758637&extension=ts
-#EXTINF:-1 tvg-id="CYTAVISION SPORT 3" tvg-logo="https://cdn.upanhlaylink.com/i/nyuNa3zo.jpg" group-title="🔹Thể thao quốc tế🔹",CYTAVISION SPORT 3 🇬🇷
-http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=758638&extension=ts
-#EXTINF:-1 tvg-id="CYTAVISION SPORT 4" tvg-logo="https://cdn.upanhlaylink.com/i/gZ0ANXu9.jpg" group-title="🔹Thể thao quốc tế🔹",CYTAVISION SPORT 4 🇬🇷
-http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=758640&extension=ts
-#EXTINF:-1 tvg-id="CYTAVISION SPORT 5" tvg-logo="https://cdn.upanhlaylink.com/i/FHiwIOkR.jpg" group-title="🔹Thể thao quốc tế🔹",CYTAVISION SPORT 5 🇬🇷
-http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=758641&extension=ts
-#EXTINF:-1 tvg-id="CYTAVISION SPORT 6" tvg-logo="https://cdn.upanhlaylink.com/i/fkATKg7H.jpg" group-title="🔹Thể thao quốc tế🔹",CYTAVISION SPORT 6 🇬🇷
-http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=758644&extension=ts
-#EXTINF:-1 tvg-id="CYTAVISION SPORT 7" tvg-logo="https://cdn.upanhlaylink.com/i/JA7F9m5t.jpg" group-title="🔹Thể thao quốc tế🔹",CYTAVISION SPORT 7 🇬🇷
-http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=758648&extension=ts
-#EXTINF:-1 tvg-id="CYTAVISION SPORT 8" tvg-logo="https://cdn.upanhlaylink.com/i/o79Q6wlp.webp" group-title="🔹Thể thao quốc tế🔹",CYTAVISION SPORT 8 🇬🇷
-http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=1017408&extension=ts
 #EXTINF:-1 tvg-id="TRACE Sport Stars" tvg-logo="https://cdn.upanhlaylink.com/i/Mdfqt4gA.png" group-title="🔹Thể thao quốc tế🔹",TRACE Sport Stars 🇸🇬
 https://tglmp01.akamaized.net/out/v1/7b64773a43184fbc9c4c1f83193db178/manifest.mpd
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/3mrKDXMH/shdsports.png" group-title="🔹Thể thao quốc tế🔹", SHAHID SPORTS 
