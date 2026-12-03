@@ -1,0 +1,57 @@
+#EXTM3U url-tvg="https://iptv-org.github.io/iptv/index.m3u"
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ NOW FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729144&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ NOW HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729145&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729134&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729135&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 2 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729136&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729137&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 3 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729138&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 3 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729139&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 4 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729140&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 4 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729141&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 5 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729142&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ SPORT 5 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729143&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 1 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729146&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 1 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729147&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 2 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729148&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729149&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 3 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729150&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 3 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729151&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 4 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729152&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 4 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729153&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 5 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729154&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 5 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729155&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 6 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729156&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 6 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729157&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 7 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729158&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 7 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729159&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 8 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729160&extension=ts
+#EXTINF:-1 group-title="PL┃ CANAL+ SPORT",PL┃ CANAL+ EXTRA 9 FHD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1729161&extension=ts
