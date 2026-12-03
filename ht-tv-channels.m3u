@@ -1224,7 +1224,7 @@ https://video.beeline.tv/live/d/channel173.isml/manifest-stb.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4b2e5f5d42771121d0dc5f6c9f74ac30:60460fa43257c537ba19a7f735d8177c
 https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/4eia4ypjxr/out/v1/2c628105d22c47dcb532e26968706a83/cenc.mpd
-#EXTINF:-1 tvg-id="Fox Sports" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-fubotv-718.png" group-title="🔹Thể thao quốc tế🔹", FOX SPORTS 🇺🇸
+#EXTINF:-1 tvg-id="Fox Sports" tvg-logo="https://img2.sport-tv-guide.live/images/tv-station-fox-86.png" group-title="🔹Thể thao quốc tế🔹", FOX SPORTS 🇺🇸
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://livesport.io.vn/ott/kids.xml
