@@ -1,6 +1,15 @@
 #EXTM3U url-tvg="https://iptv-org.github.io/iptv/index.m3u"
 
-
+#EXTINF:-1 group-title="ASIA┃ INDONESIA",ID┃ BEIN SPORTS 1 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1058937&extension=ts
+#EXTINF:-1 group-title="ASIA┃ INDONESIA",ID┃ BEIN SPORTS 2 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1058938&extension=ts
+#EXTINF:-1 group-title="ASIA┃ INDONESIA",ID┃ BEIN SPORTS 3 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1058939&extension=ts
+#EXTINF:-1 group-title="ASIA┃ INDONESIA",ID┃ BEIN SPORTS 4 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1058940&extension=ts
+#EXTINF:-1 group-title="ASIA┃ INDONESIA",ID┃ BEIN SPORTS 5 HD
+http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=1058941&extension=ts
 #EXTINF:-1 group-title="ASIA┃ HONG KONG",HK┃ NOW SPORTS 1
 http://main.light-ott.net:80/play/live.php?mac=00:1A:79:00:46:AF&stream=382843&extension=ts
 #EXTINF:-1 group-title="ASIA┃ HONG KONG",HK┃ NOW SPORTS 2
