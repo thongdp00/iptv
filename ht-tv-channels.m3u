@@ -1,18 +1,5 @@
 #EXTM3U url-tvg="https://epg.io.vn/epgc.xml" 
 
-#EXTINF:-1 tvg-id="hgtv" group-title="In The Box Copy" tvg-logo="https://img-evg1.tv360.vn/image1/2020_09_23/1600822040158/9eca53663279_480_270.png",🗝️HGTV
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://vmttv.dpdns.org/AutoKey/
-https://vmttv.dpdns.org/tv360/?id=hgtv
-#EXTINF:-1 tvg-id="abc-australia" group-title="In The Box Copy" tvg-logo="https://img-evg1.tv360.vn/image1/2021/09/30/21/1633012334655/9f82fec7aa58_480_270.png",🗝️ABC Australia
-#KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://vmttv.dpdns.org/AutoKey/
-https://vmttv.dpdns.org/tv360/?id=abc-australia
-
 #EXTINF:-1 tvg-id="tv360plus1" group-title="🔹Sự Kiện TV360🔹" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/1776266760359/ba1ca843cd06_480_270.png", TV360+1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -1578,6 +1565,12 @@ https://freem3u.xyz/api/live/play.m3u8?vid=96
 https://freem3u.xyz/api/live/play.m3u8?vid=213
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/Logo/refs/heads/main/nhkworld.png" group-title="🔹Quốc Tế🔹", NHK World
 https://freem3u.xyz/api/live/play.m3u8?vid=106
+#EXTINF:-1 tvg-id="hgtv"  tvg-logo="https://img-evg1.tv360.vn/image1/2020_09_23/1600822040158/9eca53663279_480_270.png" group-title="🔹Quốc Tế🔹",HGTV
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://vmttv.dpdns.org/AutoKey/
+https://vmttv.dpdns.org/tv360/?id=hgtv
 #EXTINF:-1 tvg-id=""  tvg-logo="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/425e1955860511.59ae62ac642ba.png" group-title="🔹Quốc Tế🔹", TRT World
 https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 tvg-id="animalhd"  tvg-logo="https://freem3u.xyz/static/images/global/animal-planet.png" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/animalplanet_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8" group-title="🔹Quốc Tế🔹", Animal Planet
