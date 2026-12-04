@@ -1797,8 +1797,13 @@ https://vmttv.dpdns.org/tv360/?id=360-doraemon
 https://vmttv.dpdns.org/tv360/?id=360-song-khoe
 #EXTINF:-1 tvg-id="360chautinhtri"  tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791859374603/b55409354603_640_360.png" group-title="🔹Phim truyện🔹", 360 Châu Tinh Trì
 https://vmttv.dpdns.org/tv360/?id=360-chau-tinh-tri
+#EXTINF:-1  tvg-id="360-tham-tu-conan" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791859301551/c840fcf1e3e0_480_270.png" group-title="🔹Phim truyện🔹", 360 Thám tử Conan
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=360-tham-tu-conan
+#EXTINF:-1 tvg-id="phim-au-my" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/09/08/1775697767861/9a6dc88794cf_640_360.png" group-title="🔹Phim truyện🔹", 360 Phim Âu Mỹ
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/?id=phim-au-my
 #EXTINF:-1 tvg-id="360bolero"  tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791858575882/443f73b6662b_640_360.png" group-title="🔹Phim truyện🔹", 360 Bolero
-
 
 #EXTINF:-1 tvg-logo="https://images.fptplay53.net/media/OTT_ECS/2026/10/12/baytienthefataldealz20261920x10801_1791800464791.jpg" group-title="🔹Phim truyện🔹", Bẫy Tiền: Cú Lừa Tiền Tỉ
 https://a.kvp726.com/20261013/cbcYptZk/3500kb/hls/index.m3u8
