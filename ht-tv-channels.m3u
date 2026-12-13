@@ -1607,7 +1607,7 @@ https://livemsk.vtvprime.vn/live_dzones/ftv.smil/manifest.mpd
 #EXTINF:-1 tvg-id="outdoor"  tvg-logo="https://images.fptplay53.net/media/channels/icon_channel_outdoor-channel_165649323545.png" group-title="Quốc Tế", Outdoor Channel
 #EXTVLCOPT:http-user-agent=VThanhTivi
 https://freem3u.xyz/api/live/play.m3u8?vid=216
-#EXTINF:-1 tvg-chno="" cuid="310" tvg-name="Wild Planet 🇺🇸" tvg-id="GBBB5000002PL" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBB5000002PL_20250107T025838SQUARE.png" group-title="🔹Quốc Tế🔹",Wild Planet 🇺🇸
+#EXTINF:-1 tvg-name="Wild Planet 🇺🇸" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBB5000002PL_20250107T025838SQUARE.png" group-title="Quốc Tế",Wild Planet 🇺🇸
 https://d1h8whhtg5u7om.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3u3ceovu5thv6/WildPlanet_GB.m3u8?wowzasessionid=@iprtlk
 #EXTINF:-1 tvg-id="arirang"  tvg-logo="https://i.ytimg.com/vi/ZqVyukYe4YM/hq720.jpg" group-title="Quốc Tế", Arirang
 https://freem3u.xyz/api/live/play.m3u8?vid=111
