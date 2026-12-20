@@ -1892,6 +1892,16 @@ https://rumble.com/hls-vod/wW2CmDy2C2c/playlist.m3u8
 https://rumble.com/hls-vod/qwW9BTABtOg/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/content/20261104/2026110403/d40511a2-d26c-432b-9b57-bfe94b9203f0-4-1--2560x1440.jpg&width=1080" group-title="Phim truyện", Kế Hoạch CM12 - Tập 16
 https://rumble.com/hls-vod/AzEbHVZcyv8/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://raw.githubusercontent.com/Vuminhthanhd/logo/refs/heads/main/T%C3%A0n%20S%E1%BB%AFa.jpg" group-title="Phim truyện", Tàn Sữa
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=421e6c1eaa0c5277a96f2cb96b4009d5:d0c02d5aac73b0ed75797a70d0273c31
+https://a26-fcdn.glxplay.io/335af63d-91b4-4212-b1a5-46ed1ce56695/e9ef24e0-824f-49bd-9d25-a5023c8dfc7b/8/d804dddadbb3e3b85ca556d81d68f77b/h264/manifest.mpd
+#EXTINF:-1 tvg-logo="https://images.fptplay53.net/media/OTT_ECS/2026/11/25/nhamaxo1920x1080_1795610918589.jpg" group-title="Phim truyện", Nhà Ma Xó
+https://a.kvp1202.com/20261127/p8eHTTmV/3500kb/hls/index.m3u8
+#EXTINF:-1  tvg-logo="https://images.fptplay53.net/media/OTT_ECS/2026/11/26/thebride20251920x1080_1795696106220.jpg" group-title="Phim truyện", Cô Dâu Ma
+https://rumble.com/hls-vod/m5HKZ9aL3ds/playlist.m3u8
 
 #EXTINF:-1 tvg-id="zing-radio-1" tvg-logo="https://photo-zmp3.zmdcdn.me/cover_rect/5/0/8/f/508fb88137284723e67c83b9c9fede28.jpg" group-title="Nghe nhạc",ZingRadio 1 - Vpop
 https://multi-playlist-zmp3.zmdcdn.me/odi6UBatld4/zhls/playback-realtime/6ddadf76e3330a6d5322/index.m3u8
