@@ -654,7 +654,8 @@ http://113.178.28.235:8889/ace/tv360mpd.php?id=92
 #EXTVLCOPT:http-user-agent=dovietsy
 http://113.178.28.235:8889/ace/tv360mpd.php?id=32
 #EXTINF:-1 tvg-id="youtv" group-title="Địa Phương" tvg-logo="https://img-ali1.tv360.vn/image1/2020_09_23/1600823396313/7b474bf7bbce_640_360.png", YouTV
-https://vmttv.dpdns.org/tv360/?id=youtv
+#EXTVLCOPT:http-user-agent=dovietsy
+http://113.178.28.235:8889/ace/tv360mpd.php?id=31
 
 #EXTINF:-1 tvg-id="canalpluspremierleague.fr" tvg-name="┃FR┃ CANAL+ PREMIER LEAGUE FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR MY CANAL+ SPORTS/CANAL+ PREMIER LEAGUE.png" group-title="Thể thao quốc tế", CANAL+ PREMIER LEAGUE 🇫🇷 (NHA)
 http://me.mdmfista.com/play/live.php?mac=00:1B:79:51:0E:FD&stream=941414&extension=ts
