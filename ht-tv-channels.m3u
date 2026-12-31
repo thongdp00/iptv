@@ -373,49 +373,46 @@ https://livevlisctcdnw.seenow.vn/livesnv2/LIFE_TV/manifest.mpd
 
 #EXTINF:-1 tvg-id="28" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/07/16/185783-505482-HTV1.png" group-title="HTV",HTV1
 #EXTVLCOPT:http-user-agent=dovietsy
-http://113.178.28.235:8889/Vieon.php?id=htv1
+http://113.178.28.235:8889/ace/tv360mpd.php?id=190
 #EXTINF:-1 tvg-id="29" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/06/05/904719-HTV2HD.png" group-title="HTV",HTV2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://tv.vietanhtv.top/vieon/vieon.php?id=vie-channel-htv2-hd
+#EXTVLCOPT:http-user-agent=dovietsy
+http://113.178.28.235:8889/ace/tv360mpd.php?id=191
 #EXTINF:-1 tvg-id="30" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/06/05/750643-HTV3.png" group-title="HTV",HTV3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-user-agent=dovietsy
-http://113.178.28.235:8889/Vieon.php?id=htv3
+http://113.178.28.235:8889/ace/tv360mpd.php?id=192
 #EXTINF:-1 tvg-id="31" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/08/14/359584-htv-key-web.png" group-title="HTV",HTV4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-user-agent=dovietsy
-http://113.178.28.235:8889/Vieon.php?id=htv4
+http://113.178.28.235:8889/ace/tv360mpd.php?id=9
 #EXTINF:-1 tvg-id="204" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/19/17/1776592892204/faf411a67b05_480_270.png" group-title="HTV",HTV5
-https://tv.vietanhtv.top/vieon/vieon.php?id=an-vien-hd
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+https://vmttv.dpdns.org/tv360/mpd.php?id=151&cdn=2
 #EXTINF:-1 tvg-id="32" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/07/16/928755-665121-HTV7HD.png" group-title="HTV",HTV7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 #EXTVLCOPT:http-user-agent=dovietsy
-http://113.178.28.235:8889/Vieon.php?id=htv7
+http://113.178.28.235:8889/ace/tv360mpd.php?id=193
 #EXTINF:-1 tvg-id="33" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/07/16/422430-665121-HTV9HD.png" group-title="HTV",HTV9
 #EXTVLCOPT:http-user-agent=dovietsy
-http://113.178.28.235:8889/Vieon.php?id=htv9
+http://113.178.28.235:8889/ace/tv360mpd.php?id=194
 #EXTINF:-1 tvg-id="34" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/07/16/546898-111250-HTVTT.png" group-title="HTV",HTV Thể Thao
 #EXTVLCOPT:http-user-agent=dovietsy
-http://113.178.28.235:8889/Vieon.php?id=htvthethao
+http://113.178.28.235:8889/ace/tv360mpd.php?id=195
  #EXTINF:-1 tvg-id="35" tvg-logo="https://img.hplus.com.vn/226x127/poster/2018/06/05/504279-ThuanViet.png" group-title="HTV",Thuần Việt
 #EXTVLCOPT:http-user-agent=dovietsy
-http://113.178.28.235:8889/Vieon.php?id=htvcthuanviet
+http://113.178.28.235:8889/ace/tv360mpd.php?id=13
 #EXTINF:-1 tvg-id="36" tvg-logo="https://img.hplus.com.vn/226x127/poster/2022/08/23/948735-HTVC-PLUS-LOGO.png" group-title="HTV",HTV Plus
 #EXTVLCOPT:http-user-agent=dovietsy
-http://113.178.28.235:8889/Vieon.php?id=htvcplus
+http://113.178.28.235:8889/ace/tv360mpd.php?id=132
 #EXTINF:-1 tvg-id="37" tvg-logo="https://img.hplus.com.vn/226x127/poster/2022/08/23/208163-DU-LICH-LOGO.png" group-title="HTV",HTV Du Lịch
 #EXTVLCOPT:http-user-agent=dovietsy
-http://113.178.28.235:8889/Vieon.php?id=htvcdulich
+http://113.178.28.235:8889/ace/tv360mpd.php?id=133
 #EXTINF:-1 tvg-id="39" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/591916-pHIM.png" group-title="HTV",HTV Phim
 #EXTVLCOPT:http-user-agent=dovietsy
-http://113.178.28.235:8889/Vieon.php?id=htvcphim
+http://113.178.28.235:8889/ace/tv360mpd.php?id=15
 #EXTINF:-1 tvg-id="40" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/866192-Gia-Dinh.png" group-title="HTV",HTV Gia Đình
 #EXTVLCOPT:http-user-agent=dovietsy
-http://113.178.28.235:8889/Vieon.php?id=htvcgiadinh
+http://113.178.28.235:8889/ace/tv360mpd.php?id=11
 #EXTINF:-1 tvg-id="41" tvg-logo="https://img.hplus.com.vn/355x200/poster/2018/06/05/143922-pn.png" group-title="HTV",HTV Phụ Nữ
 #EXTVLCOPT:http-user-agent=dovietsy
-http://113.178.28.235:8889/Vieon.php?id=htvcphunu
+http://113.178.28.235:8889/ace/tv360mpd.php?id=12
 
 #EXTINF:-1 tvg-id="sctv1hd" group-title="SCTV" tvg-logo="https://vietanhtv.id.vn/logo/sctv1.png", SCTV1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
