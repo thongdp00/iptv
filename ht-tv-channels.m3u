@@ -631,9 +631,9 @@ https://liveh12.vtvprime.vn/hls/THANHHOATV/index.m3u8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://streaming.tuyenquangtv.vn/channel/tuyenquang/playlist.m3u8
 #EXTINF:-1 tvg-id="hitv" group-title="Địa Phương" tvg-logo="https://freem3u.xyz/static/images/hanoicab/hitv.png", HiTV
-https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/hitv/KenhCoBan.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=32
 #EXTINF:-1 tvg-id="youtv" group-title="Địa Phương" tvg-logo="https://img-ali1.tv360.vn/image1/2020_09_23/1600823396313/7b474bf7bbce_640_360.png", YouTV
-https://toiyeuvietnam.dpdns.org/KhongKinhDoanhTrenLinkNay/youtv/KenhCoBan.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=31
 
 
 #EXTINF:-1 tvg-id="canalpluspremierleague.fr" tvg-name="┃FR┃ CANAL+ PREMIER LEAGUE FHD" tvg-logo="http://picon.tivi-ott.net:25461/picon/France/FR MY CANAL+ SPORTS/CANAL+ PREMIER LEAGUE.png" group-title="Thể thao quốc tế", CANAL+ PREMIER LEAGUE 🇫🇷 (NHA)
