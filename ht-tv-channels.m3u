@@ -1599,7 +1599,7 @@ https://livebytsct.vtvprime.vn/mean/5V5/manifest.mpd
 https://freem3u.xyz/api/live/play.m3u8?vid=109
 #EXTINF:-1 tvg-id="france24eng" tvg-logo="https://m.media-amazon.com/images/I/81oryzEMf-L.png" group-title="Quốc Tế", France 24
 #EXTVLCOPT:http-user-agent=dovietsy
-https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=96
 #EXTINF:-1 tvg-id="kbsworld"  tvg-logo="https://img.hplus.com.vn/728x409/banner/2018/06/05/654179-KBS.png" group-title="Quốc Tế", KBS World
 #EXTVLCOPT:http-user-agent=dovietsy
 https://freem3u.xyz/api/live/play.m3u8?vid=213
